@@ -1,0 +1,77 @@
+h1{
+    text-align: center;
+   background-color: aqua ;
+   border-radius: 20px ;
+  border: solid 2px red;
+}
+.span1 {
+    background-color: yellow;
+    
+}
+.span2 {
+    color: rgb(255, 0, 0);
+ 
+}
+h2{
+color: green;
+
+}
+h3{
+    color: rgb(4, 255, 0);
+    text-align: center;
+    background-color: yellow;
+}
+button{
+    background-color: lightblue;
+    width: 17%;
+    color: black;
+}
+.iframe{
+    text-align: center;
+    
+}
+.input1{
+    width: 78%;
+    height: 30px;
+}
+.img{
+    text-align: center;
+}
+.label1{
+    color: rgb(97, 163, 186);
+    
+}
+.label2{
+    color: rgb(77, 155, 180);
+}
+table,
+tr,
+td {
+    border: solid 2px black;
+    border-collapse: collapse;
+    text-align: center;
+}
+.th1{
+    background-color: green ;
+    color: white;
+}
+.td1{
+    background-color: black ;
+    color: white;
+}
+.th1{
+    background-color: darkblue;
+    color: white;
+}
+.h{
+    background-color: green;
+    color:  white ;
+}
+.td2{
+    background-color: red;
+    color: white;
+}
+
+
+    
+  
